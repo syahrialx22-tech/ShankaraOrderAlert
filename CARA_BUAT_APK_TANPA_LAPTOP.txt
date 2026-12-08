@@ -1,0 +1,45 @@
+CARA BUAT APK TANPA LAPTOP - CUMA PAKAI HP
+=============================================
+Kamu tidak perlu Android Studio. Kita pinjam komputer gratis di internet (GitHub) untuk membuatkan APK-nya.
+
+LANGKAH 1 - BUAT AKUN GITHUB (5 menit, di HP)
+1. Buka Chrome di HP > ketik github.com
+2. Klik Sign Up > buat pakai email kamu > ikuti sampai jadi
+3. Ingat email + password-nya
+
+LANGKAH 2 - UPLOAD PROJECT INI KE GITHUB (10 menit, di HP)
+1. Di github.com, klik + (pojok kanan atas) > New repository
+2. Nama repository: ShankaraOrderAlert
+3. Pilih Public > klik Create repository
+4. Di halaman repository itu, klik "uploading an existing file"
+5. Klik "choose your files" > pilih file ZIP ini (ShankaraOrderAlert-V3-Tanpa-Laptop.zip) - ATAU extract dulu lalu upload semua file di dalamnya
+   CARA PALING GAMPANG: Upload ZIP saja, nanti di langkah 3 kita extract di sana? Tidak, harus file-nya, bukan ZIP.
+   Jadi di HP: extract ZIP dulu pakai aplikasi Files / ZArchiver (gratis di Play Store)
+   Lalu di GitHub, pilih semua file hasil extract > Upload
+6. Klik Commit changes (tombol hijau)
+
+LANGKAH 3 - BANGUNKAN MESIN PEMBUAT APK (2 menit)
+1. Di halaman repository kamu, klik tab "Actions" di atas
+2. Kalau ada tulisan "Build APK Shankara", klik itu
+3. Klik tombol "Run workflow" > Run workflow
+4. Tunggu 3-5 menit sampai lingkaran kuning berubah jadi centang hijau
+
+LANGKAH 4 - DOWNLOAD APK-NYA (1 menit)
+1. Kalau sudah centang hijau, klik tulisan job "build" itu
+2. Scroll ke bawah, ada bagian "Artifacts"
+3. Klik "Shankara-Order-Alert-APK" > akan ter-download file ZIP
+4. Extract ZIP itu di HP, di dalamnya ada app-debug.apk
+5. Klik app-debug.apk > Install > Buka
+
+SELESAI! Sekarang buka aplikasi Shankara Order Alert di HP:
+- Klik 1. IZINKAN Tampil di atas aplikasi lain
+- Klik 2. IZINKAN Akses Notifikasi
+- Klik 3. Matikan Optimasi Baterai
+- ON-kan Switch
+- Klik TEST
+
+KALAU BINGUNG DI GITHUB:
+Cara kedua yang lebih gampang: minta tolong anak / tetangga yang punya laptop / ke warnet.
+Bilang: "Tolong bukakan file ini di Android Studio, Build APK"
+Cuma 10 menit, tidak perlu install apa-apa yang aneh.
+Atau ke tukang servis HP, bilang tolong installkan APK dari project ini, biasanya mereka bisa.

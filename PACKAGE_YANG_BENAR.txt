@@ -1,0 +1,28 @@
+PACKAGE YANG BENAR - SUDAH DICEK DARI PLAY STORE
+================================================
+1. ACI BISNIS
+   Nama di Play Store: ACI Bisnismu (Toko / Resto)
+   Package: id.aci.viuit.merchant
+   Link: https://play.google.com/store/apps/details?id=id.aci.viuit.merchant
+   Gambar: terima_aci.webp -> TERIMA PESANAN ACI BISNIS
+
+2. SHOPEE PARTNER
+   Nama di Play Store: Shopee Partner - Grow Business
+   Package: com.shopeepay.merchant.id
+   Link: https://play.google.com/store/apps/details?id=com.shopeepay.merchant.id
+   Gambar: terima_shopee.webp -> TERIMA PESANAN SHOPEE
+
+3. GRAB MERCHANT
+   Nama di Play Store: GrabMerchant
+   Package: com.grab.merchant
+   Link: https://play.google.com/store/apps/details?id=com.grab.merchant
+   Gambar: terima_grab.webp -> TERIMA PESANAN GRAB
+
+4. GOFOOD MERCHANT
+   Nama di Play Store: GoFood Merchant (dulu GoBiz)
+   Package: com.gojek.resto
+   Link: https://play.google.com/store/apps/details?id=com.gojek.resto
+   Gambar: terima_gofood.webp -> TERIMA PESANAN GOFOOD
+
+Cara memastikan di HP kamu sendiri (tidak perlu, tapi kalau mau yakin 100%):
+Play Store > cari aplikasinya > kalau yang terinstall tulisannya "Terpasang / Installed" dan namanya sama persis seperti di atas, berarti package-nya sudah benar.

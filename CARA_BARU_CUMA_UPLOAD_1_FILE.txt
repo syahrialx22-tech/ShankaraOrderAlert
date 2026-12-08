@@ -1,0 +1,7 @@
+CARA BARU - CUMA UPLOAD 1 FILE ZIP SAJA
+JANGAN upload file satu-satu, itu bikin folder hilang dan file dobel.
+1. Batalkan upload yang sekarang (Back)
+2. Upload HANYA 1 file ini saja: ShankaraOrderAlert-V4-Cuma-1-File.zip
+3. Klik Commit changes
+4. Klik tab Actions > Run workflow > tunggu 3-5 menit
+5. Download APK di Artifacts
